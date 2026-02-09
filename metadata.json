@@ -1,0 +1,9 @@
+{
+  "name": "INeedU - Find Your Soulmate",
+  "description": "A high-end dating experience with AI-powered matching, global chat rooms, and real-time location discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
